@@ -1,0 +1,12 @@
+{
+  "model_id": "DeepSeek-V4-Flash",
+  "datasets": "GSM8K",
+  "precision": "FP8",
+  "quantization": "none",
+  "temperature": 0,
+  "parallel": "TP8",
+  "max_model_len": 32768,
+  "ISL/OSL": "1k/1k",
+  "enable_prefix_caching": true,
+  "speculative_decoding": false
+}

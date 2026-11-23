@@ -1,0 +1,20 @@
+name: aisbench
+structure:
+  accuracy: "精度榜单/{dataset}/{model_name}.json"
+  performance: "性能榜单/{vendor}/{chip_model}/{model_dataset}"
+  small: "小模型测试结果/{vendor_system}"
+files:
+  control: display.yaml
+  archive:
+    method:
+      - "精度榜单/*/*.md"
+    report:
+      - "小模型测试结果/*/*.pdf"
+builder:
+  accuracy: app.parsers.aisbench:build_accuracy
+  performance: app.parsers.aisbench:build_performance
+  small: app.parsers.aisbench:build_small
+validation:
+  accuracy: ais_acc.json
+  performance: ais_perf.json
+  small: ais_small.json

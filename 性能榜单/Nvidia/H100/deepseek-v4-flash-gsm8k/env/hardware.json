@@ -1,0 +1,12 @@
+{
+  "hardware_id": "H100",
+  "node_count": 1,
+  "accelerator": "NVIDIA H100 80GB HBM3",
+  "accelerator_count": 8,
+  "accelerator_memory_gb": 80,
+  "accelerator_interconnect": "NVLink 4 / PCIe Gen5",
+  "processor": "Intel Xeon Platinum 8480+",
+  "processor_count": 2,
+  "cpu_cores": 112,
+  "power_limit_w": 700
+}

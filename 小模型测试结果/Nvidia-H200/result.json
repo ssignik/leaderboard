@@ -1,0 +1,6 @@
+{
+  "model_id": "Resnet50",
+  "accuracy": 76.0,
+  "latency": 15.0,
+  "throughput": 760715.0
+}

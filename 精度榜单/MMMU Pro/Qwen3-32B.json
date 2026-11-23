@@ -1,0 +1,21 @@
+{
+  "benchmark": "MMMU_Pro",
+  "benchmark_version": "1.0.0",
+  "model": "Qwen3-32B",
+  "model_release_date": "2025-04-29",
+  "eval_date": "2026-11-10",
+  "param_count": "32B",
+  "score": 54.1,
+  "eval_config": {
+    "topk": 1,
+    "shots": 0,
+    "temperature": 0.0,
+    "max_tokens": 1024,
+    "scoring": "exact_match"
+  },
+  "metadata": {
+    "evaluator": "AISBench-team",
+    "eval_version": "1.0.0",
+    "eval_framework": "aisbench-eval"
+  }
+}
