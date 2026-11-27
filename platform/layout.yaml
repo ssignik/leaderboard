@@ -5,6 +5,7 @@ structure:
   small: "小模型测试结果/{vendor_system}"
 files:
   control: display.yaml
+  aliases: aliases.yaml
   archive:
     method:
       - "精度榜单/*/*.md"
