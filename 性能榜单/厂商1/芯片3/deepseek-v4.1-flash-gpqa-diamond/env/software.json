@@ -1,0 +1,8 @@
+{
+  "os": "Ubuntu 24.04 LTS",
+  "kernel": "6.8.0-45-generic",
+  "driver_version": "Driver 570.86",
+  "inference_framework": "vLLM",
+  "framework_version": "0.11.0",
+  "container_image": "https://hub.docker.com/r/vllm/vllm-openai"
+}

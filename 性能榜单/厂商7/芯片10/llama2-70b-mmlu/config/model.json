@@ -1,0 +1,12 @@
+{
+  "model_id": "llama2-70b",
+  "datasets": "MMLU",
+  "precision": "BF16",
+  "quantization": "none",
+  "temperature": 0,
+  "parallel": "TP8",
+  "max_model_len": 32768,
+  "ISL/OSL": "16k1k",
+  "enable_prefix_caching": false,
+  "speculative_decoding": "未使用"
+}

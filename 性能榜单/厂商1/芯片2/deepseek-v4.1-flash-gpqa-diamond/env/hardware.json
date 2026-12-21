@@ -1,0 +1,12 @@
+{
+  "hardware_id": "芯片2",
+  "node_count": 1,
+  "accelerator": "芯片2",
+  "accelerator_count": 8,
+  "accelerator_memory_gb": 192,
+  "accelerator_interconnect": "占位",
+  "processor": "Intel Xeon Platinum 8570",
+  "processor_count": 2,
+  "cpu_cores": 112,
+  "power_limit_w": 1000
+}

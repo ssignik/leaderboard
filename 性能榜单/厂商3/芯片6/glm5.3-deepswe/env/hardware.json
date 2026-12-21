@@ -1,0 +1,12 @@
+{
+  "hardware_id": "芯片6",
+  "node_count": 1,
+  "accelerator": "芯片6",
+  "accelerator_count": 8,
+  "accelerator_memory_gb": 64,
+  "accelerator_interconnect": "392GB/s",
+  "processor": "厂商3 cpu3",
+  "processor_count": 4,
+  "cpu_cores": 192,
+  "power_limit_w": 400
+}

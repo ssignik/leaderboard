@@ -1,0 +1,12 @@
+{
+  "model_id": "kimi-k3",
+  "datasets": "GPQA Diamond",
+  "precision": "BF16",
+  "quantization": "none",
+  "temperature": 0,
+  "parallel": "TP8",
+  "max_model_len": 81920,
+  "ISL/OSL": "64k1k",
+  "enable_prefix_caching": true,
+  "speculative_decoding": "未使用"
+}

@@ -1,0 +1,12 @@
+{
+  "model_id": "deepseek-v4.1-flash",
+  "datasets": "GPQA Diamond",
+  "precision": "FP8",
+  "quantization": "none（原生 FP8 权重）",
+  "temperature": 0,
+  "parallel": "TP8（单机 8 卡），EP 关闭",
+  "max_model_len": 81920,
+  "ISL/OSL": "64k1k",
+  "enable_prefix_caching": true,
+  "speculative_decoding": "未使用"
+}

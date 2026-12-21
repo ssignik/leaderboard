@@ -1,0 +1,8 @@
+{
+  "os": "Ubuntu 22.04 LTS",
+  "kernel": "6.5.0-45-generic",
+  "driver_version": "Driver 25.0",
+  "inference_framework": "vLLM",
+  "framework_version": "0.35.0",
+  "container_image": "https://www.hiascend.com/developer/ascendhub"
+}

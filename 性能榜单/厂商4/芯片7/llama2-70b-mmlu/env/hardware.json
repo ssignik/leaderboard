@@ -1,0 +1,12 @@
+{
+  "hardware_id": "芯片7",
+  "node_count": 1,
+  "accelerator": "芯片7",
+  "accelerator_count": 8,
+  "accelerator_memory_gb": 64,
+  "accelerator_interconnect": "PCIe Gen5",
+  "processor": "厂商4 cpu4",
+  "processor_count": 2,
+  "cpu_cores": 128,
+  "power_limit_w": 350
+}

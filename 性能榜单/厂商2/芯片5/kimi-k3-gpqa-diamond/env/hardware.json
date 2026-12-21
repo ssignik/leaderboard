@@ -1,0 +1,12 @@
+{
+  "hardware_id": "芯片5",
+  "node_count": 1,
+  "accelerator": "芯片5",
+  "accelerator_count": 8,
+  "accelerator_memory_gb": 192,
+  "accelerator_interconnect": "Infinity Fabric / PCIe Gen5",
+  "processor": "厂商2 cpu2",
+  "processor_count": 2,
+  "cpu_cores": 192,
+  "power_limit_w": 750
+}

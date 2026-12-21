@@ -1,0 +1,12 @@
+{
+  "model_id": "glm-5.3",
+  "datasets": "DeepSWE",
+  "precision": "BF16",
+  "quantization": "none",
+  "temperature": 0,
+  "parallel": "TP8（Prefill/Decode 混部）",
+  "max_model_len": 32768,
+  "ISL/OSL": "16k1k",
+  "enable_prefix_caching": false,
+  "speculative_decoding": "未使用"
+}

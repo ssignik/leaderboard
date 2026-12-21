@@ -1,0 +1,12 @@
+{
+  "model_id": "glm-5.3",
+  "datasets": "DeepSWE",
+  "precision": "FP8",
+  "quantization": "none（原生 FP8 权重）",
+  "temperature": 0,
+  "parallel": "TP8",
+  "max_model_len": 32768,
+  "ISL/OSL": "16k1k",
+  "enable_prefix_caching": false,
+  "speculative_decoding": "未使用"
+}
