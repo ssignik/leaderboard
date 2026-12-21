@@ -8,5 +8,5 @@
   "max_model_len": 8192,
   "ISL/OSL": "4k2k",
   "enable_prefix_caching": false,
-  "speculative_decoding": "未使用"
+  "speculative_decoding": false
 }
