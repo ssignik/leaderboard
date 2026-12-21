@@ -1,0 +1,21 @@
+{
+  "benchmark": "Terminal_Bench_2.1",
+  "benchmark_version": "2.1.0",
+  "model": "GPT-6 Astra",
+  "model_release_date": "2026-09-03",
+  "eval_date": "2026-09-03",
+  "param_count": null,
+  "score": 87.4,
+  "eval_config": {
+    "topk": 1,
+    "shots": 0,
+    "temperature": 0.0,
+    "max_tokens": 4096,
+    "scoring": "resolution_rate"
+  },
+  "metadata": {
+    "evaluator": "Terminal-Bench-team",
+    "eval_version": "2.1",
+    "eval_framework": "Codex"
+  }
+}

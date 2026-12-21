@@ -1,0 +1,16 @@
+{
+    "model_id": "glm-5.3",
+    "dataset": "DeepSWE",
+    "precision": "FP8",
+    "quantization": "none（原生 FP8 权重）",
+    "temperature": 0,
+    "top_k": 1.0,
+    "top_p": 0.95,
+    "parallel": "TP8",
+    "max_model_len": 32768,
+    "ISL/OSL": "16k1k",
+    "enable_prefix_caching": false,
+    "speculative_decoding": "未使用",
+    "batch_size": 1,
+    "notes": "第 3 轮压测：并发上限 32，固定 16384/1024（16k1k），请求数 192；前缀缓存：关闭"
+}

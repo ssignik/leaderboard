@@ -1,0 +1,21 @@
+{
+  "benchmark": "MMMU_Pro",
+  "benchmark_version": "1.0.0",
+  "model": "Kimi K3.1 Pro",
+  "model_release_date": "2026-10-24",
+  "eval_date": "2026-11-19",
+  "param_count": "2.8T",
+  "score": 84.1,
+  "eval_config": {
+    "topk": 1,
+    "shots": 0,
+    "temperature": 0.0,
+    "max_tokens": 1024,
+    "scoring": "exact_match"
+  },
+  "metadata": {
+    "evaluator": "Moonshot AI",
+    "eval_version": "2026-11",
+    "eval_framework": "vendor-reported"
+  }
+}

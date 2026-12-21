@@ -1,0 +1,36 @@
+{
+    "system_name": "芯片5",
+    "system_size": 1,
+    "node_info": [
+        {
+            "node_count": 1,
+            "processor": {
+                "processor_count": 2,
+                "name": "厂商2 cpu2",
+                "cores_per_processor": 96,
+                "tdp_per_processor": 360
+            },
+            "accelerator": [
+                {
+                    "accelerator_count": 8,
+                    "name": "芯片5",
+                    "accelerator_memory": "192GB HBM3",
+                    "accelerator_interconnect": "Infinity Fabric / PCIe Gen5",
+                    "tdp_per_accelerator": 750
+                }
+            ],
+            "host_memory": "2TB DDR5-4800",
+            "host_network": "RoCEv2 200Gb/s x4",
+            "host_storage": "NVMe 2x3.84TB",
+            "node_config": "8 x 芯片5 OAM 服务器",
+            "os": "Ubuntu 22.04 LTS",
+            "kernel": "6.5.0-45-generic",
+            "driver": "xxx 6.3",
+            "container_link": "https://hub.docker.com/r/vllm/vllm-openai-rocm",
+            "software_notes": "vLLM 镜像，BF16 原生权重"
+        }
+    ],
+    "inference_framework": "vLLM",
+    "framework_version": "0.6.4",
+    "parallel": "TP8"
+}

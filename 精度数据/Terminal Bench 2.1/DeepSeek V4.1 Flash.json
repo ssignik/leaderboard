@@ -1,0 +1,21 @@
+{
+  "benchmark": "Terminal_Bench_2.1",
+  "benchmark_version": "2.1.0",
+  "model": "DeepSeek V4.1 Flash",
+  "model_release_date": "2026-09-09",
+  "eval_date": "2026-09-09",
+  "param_count": "552B",
+  "score": 90.6,
+  "eval_config": {
+    "topk": 1,
+    "shots": 0,
+    "temperature": 0.0,
+    "max_tokens": 4096,
+    "scoring": "resolution_rate"
+  },
+  "metadata": {
+    "evaluator": "DeepSeek",
+    "eval_version": "2026-09",
+    "eval_framework": "vendor-reported"
+  }
+}

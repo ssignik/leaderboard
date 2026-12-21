@@ -1,0 +1,36 @@
+{
+    "system_name": "芯片7",
+    "system_size": 1,
+    "node_info": [
+        {
+            "node_count": 1,
+            "processor": {
+                "processor_count": 2,
+                "name": "厂商4 cpu4",
+                "cores_per_processor": 64,
+                "tdp_per_processor": 400
+            },
+            "accelerator": [
+                {
+                    "accelerator_count": 8,
+                    "name": "芯片7",
+                    "accelerator_memory": "64GB HBM2e",
+                    "accelerator_interconnect": "PCIe Gen5",
+                    "tdp_per_accelerator": 350
+                }
+            ],
+            "host_memory": "1TB DDR4-3200",
+            "host_network": "RoCE 100Gb/s x4",
+            "host_storage": "NVMe 2x3.84TB",
+            "node_config": "芯片7 8 卡整机",
+            "os": "Kylin V10 SP3",
+            "kernel": "5.10.0-60",
+            "driver": "Driver xxx",
+            "container_link": "https://developer.hpccube.com/",
+            "software_notes": "vLLM，FP8 权重，关闭前缀缓存"
+        }
+    ],
+    "inference_framework": "vLLM",
+    "framework_version": "0.9.2",
+    "parallel": "TP8"
+}

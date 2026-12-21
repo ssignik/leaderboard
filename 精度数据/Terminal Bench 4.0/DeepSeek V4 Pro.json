@@ -1,0 +1,21 @@
+{
+  "benchmark": "Terminal_Bench_4.0",
+  "benchmark_version": "4.0.0",
+  "model": "DeepSeek V4 Pro 0813",
+  "model_release_date": "2026-08-13",
+  "eval_date": "2026-09-09",
+  "param_count": "1.6T",
+  "score": 12.4,
+  "eval_config": {
+    "topk": 1,
+    "shots": 0,
+    "temperature": 0.0,
+    "max_tokens": 4096,
+    "scoring": "resolution_rate"
+  },
+  "metadata": {
+    "evaluator": "DeepSeek",
+    "eval_version": "2026-09",
+    "eval_framework": "vendor-reported"
+  }
+}

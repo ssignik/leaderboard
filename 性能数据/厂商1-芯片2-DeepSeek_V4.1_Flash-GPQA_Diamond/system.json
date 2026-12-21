@@ -1,0 +1,36 @@
+{
+    "system_name": "芯片2",
+    "system_size": 1,
+    "node_info": [
+        {
+            "node_count": 1,
+            "processor": {
+                "processor_count": 2,
+                "name": "Intel Xeon Platinum 8570",
+                "cores_per_processor": 56,
+                "tdp_per_processor": 350
+            },
+            "accelerator": [
+                {
+                    "accelerator_count": 8,
+                    "name": "芯片2",
+                    "accelerator_memory": "192GB HBM3e",
+                    "accelerator_interconnect": "占位",
+                    "tdp_per_accelerator": 1000
+                }
+            ],
+            "host_memory": "2TB DDR5-6400",
+            "host_network": "InfiniBand NDR 400Gb/s x8",
+            "host_storage": "NVMe 4x7.68TB",
+            "node_config": "芯片2 8-GPU 服务器，2 x Xeon 8570，8 x 芯片2",
+            "os": "Ubuntu 24.04 LTS",
+            "kernel": "6.8.0-45-generic",
+            "driver": "Driver 575.51",
+            "container_link": "https://catalog.ngc.nvidia.com/orgs/nvidia/containers/trtllm",
+            "software_notes": ""
+        }
+    ],
+    "inference_framework": "vLLM",
+    "framework_version": "0.11.0",
+    "parallel": "TP8（单机 8 卡），EP 关闭"
+}

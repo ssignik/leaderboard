@@ -1,0 +1,21 @@
+{
+  "benchmark": "DeepSWE",
+  "benchmark_version": "1.1.0",
+  "model": "DeepSeek V4 Pro",
+  "model_release_date": "2026-08-13",
+  "eval_date": "2026-09-21",
+  "param_count": "1.6T",
+  "score": 63.0,
+  "eval_config": {
+    "topk": 1,
+    "shots": 0,
+    "temperature": 0.0,
+    "max_tokens": 4096,
+    "scoring": "pass@1"
+  },
+  "metadata": {
+    "evaluator": "AISBench-team",
+    "eval_version": "1.0.0",
+    "eval_framework": "aisbench-eval"
+  }
+}

@@ -1,0 +1,16 @@
+{
+    "model_id": "kimi-k3",
+    "dataset": "GPQA Diamond",
+    "precision": "BF16",
+    "quantization": "none",
+    "temperature": 0,
+    "top_k": 1.0,
+    "top_p": 0.95,
+    "parallel": "TP8",
+    "max_model_len": 81920,
+    "ISL/OSL": "64k1k",
+    "enable_prefix_caching": true,
+    "speculative_decoding": "未使用",
+    "batch_size": 1,
+    "notes": "第 3 轮压测：并发上限 16，固定 65536/1024（64k1k），请求数 96；前缀缓存：开启，前缀缓存命中率约 90%"
+}

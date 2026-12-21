@@ -1,0 +1,21 @@
+{
+  "benchmark": "Terminal_Bench_4.0",
+  "benchmark_version": "4.0.0",
+  "model": "Kimi K3.1 Pro",
+  "model_release_date": "2026-10-24",
+  "eval_date": "2026-10-24",
+  "param_count": "2.8T",
+  "score": 59.6,
+  "eval_config": {
+    "topk": 1,
+    "shots": 0,
+    "temperature": 0.0,
+    "max_tokens": 4096,
+    "scoring": "resolution_rate"
+  },
+  "metadata": {
+    "evaluator": "Terminal-Bench-team",
+    "eval_version": "4.0",
+    "eval_framework": "Claude Code"
+  }
+}

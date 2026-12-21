@@ -1,0 +1,36 @@
+{
+    "system_name": "芯片1",
+    "system_size": 1,
+    "node_info": [
+        {
+            "node_count": 18,
+            "processor": {
+                "processor_count": 2,
+                "name": "厂商1 cpu-type-1",
+                "cores_per_processor": 72,
+                "tdp_per_processor": 500
+            },
+            "accelerator": [
+                {
+                    "accelerator_count": 4,
+                    "name": "芯片1",
+                    "accelerator_memory": "288GB HBM3e",
+                    "accelerator_interconnect": "占位",
+                    "tdp_per_accelerator": 1400
+                }
+            ],
+            "host_memory": "2TB LPDDR5X-8533",
+            "host_network": "InfiniBand NDR 400Gb/s x8",
+            "host_storage": "NVMe 8x3.84TB",
+            "node_config": "芯片1 整机柜，18 节点 x 4 GPU，单柜 72 卡",
+            "os": "Ubuntu 24.04 LTS",
+            "kernel": "6.8.0-51-generic",
+            "driver": "Driver 580.65.06",
+            "container_link": "",
+            "software_notes": "长上下文 KV 分页 + 前缀缓存"
+        }
+    ],
+    "inference_framework": "vLLM",
+    "framework_version": "0.11.0",
+    "parallel": "Prefill: EP32 x TP4；Decode: EP36 x TP2；PD 分离部署"
+}

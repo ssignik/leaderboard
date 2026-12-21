@@ -1,0 +1,36 @@
+{
+    "system_name": "芯片3",
+    "system_size": 1,
+    "node_info": [
+        {
+            "node_count": 1,
+            "processor": {
+                "processor_count": 2,
+                "name": "Intel Xeon Platinum 8480+",
+                "cores_per_processor": 112,
+                "tdp_per_processor": 350
+            },
+            "accelerator": [
+                {
+                    "accelerator_count": 8,
+                    "name": "芯片3",
+                    "accelerator_memory": "80GB HBM3",
+                    "accelerator_interconnect": "PCIe Gen5",
+                    "tdp_per_accelerator": 700
+                }
+            ],
+            "host_memory": "2TB DDR5-4800",
+            "host_network": "InfiniBand NDR 400Gb/s x4",
+            "host_storage": "NVMe 4x3.84TB",
+            "node_config": "芯片3 单节点，8 x 芯片3",
+            "os": "Ubuntu 24.04 LTS",
+            "kernel": "6.8.0-45-generic",
+            "driver": "Driver 570.86",
+            "container_link": "https://hub.docker.com/r/vllm/vllm-openai",
+            "software_notes": "vLLM 官方镜像，chunked prefill 8192，BF16 原生权重"
+        }
+    ],
+    "inference_framework": "vLLM",
+    "framework_version": "0.11.0",
+    "parallel": "TP8，chunked prefill 8192"
+}

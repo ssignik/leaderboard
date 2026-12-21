@@ -1,0 +1,21 @@
+{
+  "benchmark": "AutomationBench",
+  "benchmark_version": "1.5.3",
+  "model": "DeepSeek V4.1 Flash",
+  "model_release_date": "2026-09-09",
+  "eval_date": "2026-12-08",
+  "param_count": "552B (MoE, 8B prefill / 16B decode active)",
+  "score": 14.0,
+  "eval_config": {
+    "topk": 1,
+    "shots": 0,
+    "temperature": 0.0,
+    "max_tokens": 4096,
+    "scoring": "pass^5"
+  },
+  "metadata": {
+    "evaluator": "Zapier",
+    "eval_version": "1.5.3",
+    "eval_framework": "AutomationBench-1.5"
+  }
+}

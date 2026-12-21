@@ -1,0 +1,21 @@
+{
+  "benchmark": "AutomationBench",
+  "benchmark_version": "1.0.6",
+  "model": "GLM-5.3",
+  "model_release_date": "2026-08-14",
+  "eval_date": "2026-08-27",
+  "param_count": "753B (MoE, ~40B active)",
+  "score": 48.2,
+  "eval_config": {
+    "topk": 1,
+    "shots": 0,
+    "temperature": 0.0,
+    "max_tokens": 4096,
+    "scoring": "pass@1"
+  },
+  "metadata": {
+    "evaluator": "Z.AI",
+    "eval_version": "1.0.6",
+    "eval_framework": "vendor-reported"
+  }
+}

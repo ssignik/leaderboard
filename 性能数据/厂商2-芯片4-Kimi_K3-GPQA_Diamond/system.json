@@ -1,0 +1,36 @@
+{
+    "system_name": "芯片4",
+    "system_size": 1,
+    "node_info": [
+        {
+            "node_count": 1,
+            "processor": {
+                "processor_count": 2,
+                "name": "厂商2 cpu2",
+                "cores_per_processor": 64,
+                "tdp_per_processor": 400
+            },
+            "accelerator": [
+                {
+                    "accelerator_count": 8,
+                    "name": "芯片4",
+                    "accelerator_memory": "288GB HBM3e",
+                    "accelerator_interconnect": "Infinity Fabric / PCIe Gen5",
+                    "tdp_per_accelerator": 1000
+                }
+            ],
+            "host_memory": "3TB DDR5-6000",
+            "host_network": "InfiniBand NDR 400Gb/s x8",
+            "host_storage": "NVMe 4x7.68TB",
+            "node_config": "8 x 芯片4 OAM 服务器",
+            "os": "Ubuntu 24.04 LTS",
+            "kernel": "6.8.0-49-generic",
+            "driver": "xxx 7.0",
+            "container_link": "https://hub.docker.com/r/rocm/sglang",
+            "software_notes": "SGLang镜像，启用 radix attention 与前缀复用"
+        }
+    ],
+    "inference_framework": "SGLang",
+    "framework_version": "0.5.2",
+    "parallel": "TP8，radix cache 开启"
+}

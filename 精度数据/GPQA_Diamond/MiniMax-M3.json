@@ -1,0 +1,21 @@
+{
+  "benchmark": "GPQA_Diamond",
+  "benchmark_version": "1.0.0",
+  "model": "MiniMax M3",
+  "model_release_date": "2026-05-01",
+  "eval_date": "2026-12-11",
+  "param_count": "428B",
+  "score": 93.0,
+  "eval_config": {
+    "topk": 1,
+    "shots": 0,
+    "temperature": 0.0,
+    "max_tokens": 1024,
+    "scoring": "exact_match"
+  },
+  "metadata": {
+    "evaluator": "AISBench-team",
+    "eval_version": "1.0.0",
+    "eval_framework": "aisbench-eval"
+  }
+}
