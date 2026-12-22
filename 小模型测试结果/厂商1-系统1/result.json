@@ -1,5 +1,5 @@
 {
-  "model_id": "Resnet50",
+  "model_id": "模型1",
   "accuracy": 76.0,
   "latency": 15.0,
   "throughput": 760715.0
