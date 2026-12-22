@@ -1,6 +1,6 @@
 name: aisbench
 structure:
-  accuracy: "精度榜单/{dataset}/{model_name}.json"
+  accuracy: "精度榜单/{dataset}/{model_name}/{repro_method}/{model_file}.json"
   performance: "性能榜单/{vendor}/{chip_model}/{model_dataset}"
   small: "小模型测试结果/{vendor_system}"
 files:
@@ -8,7 +8,7 @@ files:
   aliases: aliases.yaml
   archive:
     method:
-      - "精度榜单/*/*.md"
+      - "精度榜单/*/*/*/*.md"
     report:
       - "小模型测试结果/*/*.pdf"
 builder:

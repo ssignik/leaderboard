@@ -1,0 +1,21 @@
+{
+  "benchmark": "Terminal_Bench_4.0",
+  "benchmark_version": "4.0.0",
+  "model": "Claude Opus 5.5",
+  "model_release_date": "2026-09-22",
+  "eval_date": "2026-09-22",
+  "param_count": null,
+  "score": 64.1,
+  "eval_config": {
+    "topk": 1,
+    "shots": 0,
+    "temperature": 0.0,
+    "max_tokens": 4096,
+    "scoring": "resolution_rate"
+  },
+  "metadata": {
+    "evaluator": "AISBench-team",
+    "eval_version": "1.0.6",
+    "eval_framework": "aisbench-eval"
+  }
+}

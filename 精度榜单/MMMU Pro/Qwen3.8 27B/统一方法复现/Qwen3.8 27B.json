@@ -1,0 +1,21 @@
+{
+  "benchmark": "MMMU_Pro",
+  "benchmark_version": "1.0.0",
+  "model": "Qwen3.8 27B",
+  "model_release_date": "2026-09-02",
+  "eval_date": "2026-12-17",
+  "param_count": "27B",
+  "score": 76.9,
+  "eval_config": {
+    "topk": 1,
+    "shots": 0,
+    "temperature": 0.0,
+    "max_tokens": 1024,
+    "scoring": "exact_match"
+  },
+  "metadata": {
+    "evaluator": "AISBench-team",
+    "eval_version": "1.0.6",
+    "eval_framework": "aisbench-eval"
+  }
+}

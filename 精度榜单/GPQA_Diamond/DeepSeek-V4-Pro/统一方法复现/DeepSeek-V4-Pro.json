@@ -1,0 +1,21 @@
+{
+  "benchmark": "GPQA_Diamond",
+  "benchmark_version": "1.0.0",
+  "model": "DeepSeek-V4-Pro",
+  "model_release_date": "2026-08-13",
+  "eval_date": "2026-12-11",
+  "param_count": "1.6T",
+  "score": 88.9,
+  "eval_config": {
+    "topk": 1,
+    "shots": 0,
+    "temperature": 0.0,
+    "max_tokens": 1024,
+    "scoring": "exact_match"
+  },
+  "metadata": {
+    "evaluator": "AISBench-team",
+    "eval_version": "1.0.6",
+    "eval_framework": "aisbench-eval"
+  }
+}

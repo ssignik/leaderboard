@@ -1,0 +1,21 @@
+{
+  "benchmark": "DeepSWE",
+  "benchmark_version": "1.1.0",
+  "model": "GLM-5.2",
+  "model_release_date": "2026-06-01",
+  "eval_date": "2026-09-21",
+  "param_count": "753B",
+  "score": 42.3,
+  "eval_config": {
+    "topk": 1,
+    "shots": 0,
+    "temperature": 0.0,
+    "max_tokens": 4096,
+    "scoring": "pass@1"
+  },
+  "metadata": {
+    "evaluator": "AISBench-team",
+    "eval_version": "1.0.6",
+    "eval_framework": "aisbench-eval"
+  }
+}

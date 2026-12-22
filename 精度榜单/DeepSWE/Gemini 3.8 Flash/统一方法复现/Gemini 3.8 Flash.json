@@ -1,0 +1,21 @@
+{
+  "benchmark": "DeepSWE",
+  "benchmark_version": "1.1.0",
+  "model": "Gemini 3.8 Flash",
+  "model_release_date": "2026-08-01",
+  "eval_date": "2026-09-21",
+  "param_count": null,
+  "score": 73.8,
+  "eval_config": {
+    "topk": 1,
+    "shots": 0,
+    "temperature": 0.0,
+    "max_tokens": 4096,
+    "scoring": "pass@1"
+  },
+  "metadata": {
+    "evaluator": "AISBench-team",
+    "eval_version": "1.0.6",
+    "eval_framework": "aisbench-eval"
+  }
+}
