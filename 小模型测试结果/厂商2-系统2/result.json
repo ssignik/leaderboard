@@ -1,5 +1,5 @@
 {
-  "model_id": "模型2",
+  "model_id": "模型1",
   "accuracy": 75.4,
   "latency": 16.8,
   "throughput": 512300.0
