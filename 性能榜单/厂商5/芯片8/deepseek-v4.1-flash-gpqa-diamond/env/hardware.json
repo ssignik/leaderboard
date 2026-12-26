@@ -1,0 +1,12 @@
+{
+  "hardware_id": "芯片8",
+  "node_count": 1,
+  "accelerator": "芯片8",
+  "accelerator_count": 8,
+  "accelerator_memory_gb": 48,
+  "accelerator_interconnect": "PCIe Gen5",
+  "processor": "Intel Xeon Gold 6338",
+  "processor_count": 2,
+  "cpu_cores": 64,
+  "power_limit_w": 300
+}

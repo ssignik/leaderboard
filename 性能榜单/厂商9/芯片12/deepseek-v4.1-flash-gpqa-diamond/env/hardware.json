@@ -1,0 +1,12 @@
+{
+  "hardware_id": "芯片12",
+  "node_count": 1,
+  "accelerator": "芯片12",
+  "accelerator_count": 8,
+  "accelerator_memory_gb": 96,
+  "accelerator_interconnect": "PCIe Gen5",
+  "processor": "厂商9 cpu9",
+  "processor_count": 2,
+  "cpu_cores": 128,
+  "power_limit_w": 700
+}

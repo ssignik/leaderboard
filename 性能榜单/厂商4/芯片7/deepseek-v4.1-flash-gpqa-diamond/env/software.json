@@ -1,0 +1,8 @@
+{
+  "os": "Kylin V10 SP3",
+  "kernel": "5.10.0-60",
+  "driver_version": "Driver xxx",
+  "inference_framework": "vLLM",
+  "framework_version": "0.9.2",
+  "container_image": "https://developer.hpccube.com/"
+}

@@ -1,0 +1,8 @@
+{
+  "os": "Ubuntu 22.04 LTS",
+  "kernel": "5.15.0-119",
+  "driver_version": "Driver 25.0",
+  "inference_framework": "vLLM",
+  "framework_version": "0.11.3",
+  "container_image": "https://gitee.com/cambricon/vllm-mlu"
+}
